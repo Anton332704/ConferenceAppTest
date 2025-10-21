@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/conferenceFragment">
+
+    <fragment
+        android:id="@+id/conferenceFragment"
+        android:name="com.example.feature_calendar.presentaion.fragment.ConferenceFragment"
+        android:label="Conference" />
+
+    <fragment
+        android:id="@+id/conferenceInfoFragment"
+        android:name="com.example.feature_calendar.presentaion.fragment.ConferenceInfoFragment"
+        android:label="Conference Info" />
+</navigation>

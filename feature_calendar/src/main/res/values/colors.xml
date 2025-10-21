@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="item_default">#EFF2F9</color>
+    <color name="item_card_second">#e8edf9</color>
+    <color name="text_primary">#060A3C</color>
+    <color name="text_date">#0E1234</color>
+    <color name="text_month">#666</color>
+
+    <color name="white">#fff</color>
+    <color name="black_text">#0E1234</color>
+    <color name="btn_main">#456AEF</color>
+
+</resources>
